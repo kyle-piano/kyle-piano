@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kyle Piano</title>
-  <meta name="description" content="Kyle Piano is a Computer Science student at Cal Poly. This portfolio highlights data science coursework and projects.">
+  <meta name="description" content="Kyle Piano is a Computer Science student at Cal Poly sharing data science coursework and projects.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,6 +14,7 @@
       <nav aria-label="Main">
         <a class="site-title" href="#top">Kyle Piano</a>
         <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#courses">Courses</a>
         <a href="https://github.com/kyle-piano">GitHub</a>
@@ -25,9 +26,10 @@
 
     <section class="intro" aria-label="About">
       <div>
-        <p class="subtitle">Computer Science student, Cal Poly</p>
+        <p class="subtitle">Computer Science, Cal Poly</p>
         <h1>Kyle Piano</h1>
-        <p class="lead">I am a Computer Science student at Cal Poly. This portfolio highlights my data science coursework and a team project analyzing NBA player origins, defensive performance, and hustle.</p>
+        <p class="lead">I am a Computer Science student at Cal Poly. This portfolio presents data science labs and a team project completed in DATA 3301.</p>
+        <p>Email: <a href="mailto:kpiano@calpoly.edu">kpiano@calpoly.edu</a></p>
       </div>
       <img src="assets/kp-headshot.jpeg" alt="Portrait of Kyle Piano" width="180" height="180">
     </section>
@@ -36,35 +38,133 @@
     <section id="projects" aria-labelledby="projects-heading">
       <h2 id="projects-heading">Projects</h2>
 
+      <!-- Highlight project: final project report, source notebook, and data repository. -->
       <article class="highlight">
-        <img src="assets/q2_model_rmse.png" alt="Bar chart comparing test RMSE for DBPM prediction models using player height and weight, by position group">
+        <img src="assets/q2_model_rmse.png" alt="Test RMSE comparison for NBA defensive performance models using player height and weight">
         <div>
           <span class="label">Highlight</span>
           <h3>NBA Origins, Childhood Economics, and Defensive Performance</h3>
-          <p>In a team project, we tested whether childhood county poverty and income predict NBA defensive performance, and compared those results with player size and a constructed hustle score. My main focus was model selection and evaluation. The socioeconomic features did not improve on the baseline in our saved results; the center size result was promising on one test split but much weaker in cross-validation.</p>
-          <ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>regression</li><li>Altair</li></ul>
+          <p>Our team studied whether players’ childhood county conditions relate to NBA defensive performance. We compared childhood poverty and income models with player-size models, examined a hustle score, and explored origin and era patterns. My main focus was model selection and evaluation.</p>
+          <ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>regression</li><li>data visualization</li></ul>
           <div class="links">
             <a href="https://github.com/kyle-piano/DATA3301-Final-Project-Datasets">Project data</a>
+            <a href="notebooks/DATA3301_Final_Project_Report.html">Report</a>
+            <a href="notebooks/DATA3301_Final_Project_Report.ipynb" download>Notebook</a>
           </div>
         </div>
       </article>
 
-      <h3>Selected coursework</h3>
-      <ul class="courses">
-        <li><a href="notebooks/Lab1_World_Population_and_Corruption.ipynb">Lab 1: World Population and Corruption</a></li>
-        <li><a href="notebooks/Lab2_Shark_Tank_Investment_Analysis.ipynb">Lab 2: Shark Tank Investment Analysis</a></li>
-        <li><a href="notebooks/Lab3_Car_Fuel_Efficiency.ipynb">Lab 3: Car Fuel Efficiency</a></li>
-        <li><a href="notebooks/Lab4_Palmer_Penguins_Analysis.ipynb">Lab 4: Palmer Penguins Analysis</a></li>
-        <li><a href="notebooks/Lab5_California_Lawmakers.ipynb">Lab 5: California Lawmakers</a></li>
-        <li><a href="notebooks/Lab6_Heart_Disease_Classification.ipynb">Lab 6: Heart Disease Classification</a></li>
-        <li><a href="notebooks/Lab7_Decision_Trees_and_Ensembles.ipynb">Lab 7: Decision Trees and Ensembles</a></li>
-        <li><a href="notebooks/Lab8_Clustering_Evaluation_and_Reporting.ipynb">Lab 8: Clustering Evaluation and Reporting</a></li>
-      </ul>
+      <h3>Other projects</h3>
+      <div class="grid">
+        <article class="project">
+          <h3>Lab 1: World Population and Corruption</h3>
+          <p>Combined population and corruption-perception data to explore country-level patterns and relationships.</p>
+          <ul class="tags"><li>pandas</li><li>data cleaning</li><li>joins</li></ul>
+          <div class="spacer"></div>
+          <div class="links">
+            <a href="notebooks/Lab1_World_Population_and_Corruption.ipynb" download>Notebook</a>
+            <a href="notebooks/Lab1_World_Population_and_Corruption.html">Full analysis</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Lab 2: Shark Tank Investment Analysis</h3>
+          <p>Cleaned and explored Shark Tank pitch data to examine investment outcomes and company characteristics.</p>
+          <ul class="tags"><li>pandas</li><li>data cleaning</li><li>exploratory analysis</li></ul>
+          <div class="spacer"></div>
+          <div class="links">
+            <a href="notebooks/Lab2_Shark_Tank_Investment_Analysis.ipynb" download>Notebook</a>
+            <a href="notebooks/Lab2_Shark_Tank_Investment_Analysis.html">Full analysis</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Lab 3: Cars and Fuel Efficiency</h3>
+          <p>Analyzed a car fuel-efficiency dataset and examined how vehicle characteristics relate to miles per gallon.</p>
+          <ul class="tags"><li>pandas</li><li>visualization</li><li>data analysis</li></ul>
+          <div class="spacer"></div>
+          <div class="links">
+            <a href="notebooks/Lab3_Car_Fuel_Efficiency.ipynb" download>Notebook</a>
+            <a href="notebooks/Lab3_Car_Fuel_Efficiency.html">Full analysis</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Lab 4: Palmer Penguins Analysis</h3>
+          <p>Explored measurements from Palmer Station penguins and used the data to investigate differences among penguins.</p>
+          <ul class="tags"><li>pandas</li><li>visualization</li><li>modeling</li></ul>
+          <div class="spacer"></div>
+          <div class="links">
+            <a href="notebooks/Lab4_Palmer_Penguins_Analysis.ipynb" download>Notebook</a>
+            <a href="notebooks/Lab4_Palmer_Penguins_Analysis.html">Full analysis</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Lab 5: California Lawmakers</h3>
+          <p>Worked with California lawmaker data to investigate patterns in the provided records and apply data-science methods.</p>
+          <ul class="tags"><li>data wrangling</li><li>pandas</li><li>analysis</li></ul>
+          <div class="spacer"></div>
+          <div class="links">
+            <a href="notebooks/Lab5_California_Lawmakers.ipynb" download>Notebook</a>
+            <a href="notebooks/Lab5_California_Lawmakers.html">Full analysis</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Lab 6: Heart Disease Classification</h3>
+          <p>Applied classification methods to a heart-disease dataset and examined model performance.</p>
+          <ul class="tags"><li>classification</li><li>scikit-learn</li><li>evaluation</li></ul>
+          <div class="spacer"></div>
+          <div class="links">
+            <a href="notebooks/Lab6_Heart_Disease_Classification.ipynb" download>Notebook</a>
+            <a href="notebooks/Lab6_Heart_Disease_Classification.html">Full analysis</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Lab 7: Decision Trees and Ensembles</h3>
+          <p>Used a selected dataset to apply decision trees and ensemble methods, then considered their performance.</p>
+          <ul class="tags"><li>decision trees</li><li>ensembles</li><li>model evaluation</li></ul>
+          <div class="spacer"></div>
+          <div class="links">
+            <a href="notebooks/Lab7_Decision_Trees_and_Ensembles.ipynb" download>Notebook</a>
+            <a href="notebooks/Lab7_Decision_Trees_and_Ensembles.html">Full analysis</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Lab 8: Clustering Evaluation and Reporting</h3>
+          <p>Applied clustering methods, evaluated the resulting groups, and reported what the analysis supports.</p>
+          <ul class="tags"><li>clustering</li><li>evaluation</li><li>reporting</li></ul>
+          <div class="spacer"></div>
+          <div class="links">
+            <a href="notebooks/Lab8_Clustering_Evaluation_and_Reporting.ipynb" download>Notebook</a>
+            <a href="notebooks/Lab8_Clustering_Evaluation_and_Reporting.html">Full analysis</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =============================== EXPERIENCE =============================== -->
+    <section id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+      <div class="entry">
+        <div class="when">Fall 2026</div>
+        <div>
+          <h3>Data Science Project Contributor</h3>
+          <div class="where">DATA 3301, Cal Poly · San Luis Obispo, CA</div>
+          <ul>
+            <li>Worked with a teammate across data collection, analysis, and report preparation for an NBA player origins project.</li>
+            <li>Focused primarily on model selection and evaluation.</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <!-- ================================= SKILLS ================================= -->
     <section id="skills" aria-labelledby="skills-heading">
-      <h2 id="skills-heading">DATA 3301 tools and methods</h2>
+      <h2 id="skills-heading">Skills</h2>
       <div class="skills">
         <div>
           <h3>Programming</h3>
@@ -85,6 +185,10 @@
         <div>
           <h3>Communication</h3>
           <ul class="tags"><li>data visualization</li><li>written reports</li><li>presentations</li></ul>
+        </div>
+        <div>
+          <h3>Other</h3>
+          <ul class="tags"><li>Git and GitHub</li><li>team projects</li></ul>
         </div>
       </div>
     </section>
